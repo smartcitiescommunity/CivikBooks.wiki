@@ -12,8 +12,8 @@ Matriz Asociativa
 <td>Objetivo 6: Agua Limpia y Saneamiento</td>
 <td>Objetivo 7: Energía Asequible y No Contaminante</td>
 <td>Objetivo 8: Trabajo Decente y Crecimiento Económico</td>
-<td>Objetivo 9:</td>
-<td>Objetivo 10:</td>
+<td>Objetivo 9: Industria, Innovación E Infraestructura</td>
+<td>Objetivo 10: Reducción de Desigualdades</td>
 <td>Objetivo 11:</td>
 <td>Objetivo 12:</td>
 <td>Objetivo 13:</td>
