@@ -14,13 +14,13 @@ Matriz Asociativa
 <td>Objetivo 8: Trabajo Decente y Crecimiento Económico</td>
 <td>Objetivo 9: Industria, Innovación E Infraestructura</td>
 <td>Objetivo 10: Reducción de Desigualdades</td>
-<td>Objetivo 11:</td>
-<td>Objetivo 12:</td>
-<td>Objetivo 13:</td>
-<td>Objetivo 14:</td>
-<td>Objetivo 15:</td>
-<td>Objetivo 16:</td>
-<td>Objetivo 17:</td>
+<td>Objetivo 11: Ciudades y Comunidades Sostenibles</td>
+<td>Objetivo 12: Producción y Consumo Responsables</td>
+<td>Objetivo 13: Acción por el Clima</td>
+<td>Objetivo 14: Vida submarina</td>
+<td>Objetivo 15: Vida de Ecosistemas Terrestres</td>
+<td>Objetivo 16: Paz, Justicia e Instituciones Solidas</td>
+<td>Objetivo 17: Alianzas para lograr objetivos</td>
 </tr>
 <tr>
 <td>&nbsp;</td>
